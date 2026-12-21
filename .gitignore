@@ -13,5 +13,6 @@ build/
 *.egg-info/
 
 # Claude Code
-.claude/
+.claude/*
+!.claude/agents/
 .claude_history
